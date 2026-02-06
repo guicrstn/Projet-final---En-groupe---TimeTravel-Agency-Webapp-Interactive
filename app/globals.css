@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  /* Dark navy + warm copper accent */
+  :root {
+    --background: 222 30% 10%;
+    --foreground: 35 20% 90%;
+    --card: 222 25% 13%;
+    --card-foreground: 35 20% 90%;
+    --popover: 222 25% 13%;
+    --popover-foreground: 35 20% 90%;
+    --primary: 28 70% 55%;
+    --primary-foreground: 222 30% 10%;
+    --secondary: 222 20% 17%;
+    --secondary-foreground: 35 15% 75%;
+    --muted: 222 20% 17%;
+    --muted-foreground: 222 10% 55%;
+    --accent: 28 70% 55%;
+    --accent-foreground: 222 30% 10%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 222 15% 20%;
+    --input: 222 15% 20%;
+    --ring: 28 70% 55%;
+    --copper: 28 70% 55%;
+    --copper-light: 28 65% 65%;
+    --chart-1: 28 70% 55%;
+    --chart-2: 222 20% 35%;
+    --chart-3: 28 50% 45%;
+    --chart-4: 222 15% 50%;
+    --chart-5: 35 50% 55%;
+    --radius: 0.5rem;
+    --sidebar-background: 222 25% 13%;
+    --sidebar-foreground: 35 20% 90%;
+    --sidebar-primary: 28 70% 55%;
+    --sidebar-primary-foreground: 222 30% 10%;
+    --sidebar-accent: 222 20% 17%;
+    --sidebar-accent-foreground: 35 20% 90%;
+    --sidebar-border: 222 15% 20%;
+    --sidebar-ring: 28 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(222 30% 10%);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(222 15% 22%);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(28 70% 55%);
+  }
+}
